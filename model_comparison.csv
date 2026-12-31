@@ -1,0 +1,5 @@
+model,train_accuracy,test_accuracy,gap,f1,roc_auc,train_seconds
+Logistic Regression,0.8197,0.8373,-0.0176,0.9043,0.8054,0.767
+Decision Tree,0.849,0.8408,0.0082,0.9042,0.8172,0.218
+Random Forest,0.8799,0.8373,0.0426,0.9038,0.8481,5.946
+XGBoost,0.861,0.8339,0.0271,0.9005,0.8559,0.212
